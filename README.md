@@ -1,109 +1,57 @@
 <div align="center">
 
-  <img src="./hero.svg" alt="Aryansh Sharma - Developer Profile Banner" width="100%">
+<img src="./hero.svg" alt="Aryansh Sharma — Computer Science Engineering student and developer" width="100%">
 
-  <br/><br/>
+<br>
 
-  [![GitHub followers](https://img.shields.io/github/followers/aryanshsharma2025-max?label=Followers&style=for-the-badge&logo=github&color=10B981&labelColor=0D1117)](https://github.com/aryanshsharma2025-max)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/aryansh-sharma-b17a05396)
-  [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:aryanshsharma2005@gmail.com)
-  [![Status](https://img.shields.io/badge/Status-B.Tech_CSE_Undergraduate-FF9933?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=0D1117)](https://github.com/aryanshsharma2025-max)
-
-</div>
-
----
-
-### 👨‍💻 About Me
-
-> **Third-semester Computer Science & Engineering undergraduate focusing on core programming foundations, relational databases, data structures, and project-based backend learning.**
-
-I am a 3rd-Semester B.Tech Computer Science & Engineering student at SSIPMT Raipur (CSVTU). My academic focus and technical learning center on:
-- **Programming Foundations:** Writing structured, reliable code with independent foundations in C, C++, and Python.
-- **Web Development & Databases:** Working knowledge of HTML, CSS, JavaScript, and PHP, alongside practical relational database concepts, ER diagrams, normalization, and SQL querying in MySQL.
-- **Backend Learning Through Projects:** Learning backend fundamentals through academic coursework and independent projects, with basic exposure to Java, Spring Boot, and FastAPI as project technologies rather than established professional expertise.
-- **Data Structures & Algorithms:** Practising algorithmic problem solving in C++ on LeetCode and GeeksforGeeks, alongside structured modular programming exercises covering language mechanics and data structures.
-- **Frontend & Project Exploration:** Basic exposure to React and Vite through UI prototypes, as well as exploring document processing and rule-based validation in project contexts.
-
----
-
-### 🏛️ Technical Focus Areas
-
-<div align="center">
-
-| Programming Foundations & DSA | Web Development | Databases & Backend | Applied AI & Projects |
-|:---|:---|:---|:---|
-| • C, C++<br/>• Python<br/>• Data Structures & Algorithms<br/>• LeetCode and GeeksforGeeks | • HTML, CSS<br/>• JavaScript<br/>• PHP<br/>• React, Vite (Basic Exposure) | • MySQL<br/>• ER Diagrams and Normalization<br/>• Java, Spring Boot (Project Exposure)<br/>• Python, FastAPI (Project Exposure) | • Gemini API Integration<br/>• Python-based Rule Engines<br/>• Document Processing<br/>• Blockchain Concepts (Project Exposure) |
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/aryansh-sharma-b17a05396)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:aryanshsharma2005@gmail.com)
+[![GitHub followers](https://img.shields.io/github/followers/aryanshsharma2025-max?label=Followers&style=for-the-badge&logo=github&color=10B981&labelColor=0D1117)](https://github.com/aryanshsharma2025-max)
 
 </div>
 
----
+## About
 
-### 🛠️ Technologies Used Across Projects & Coursework
+I'm a third-semester B.Tech Computer Science & Engineering student at SSIPMT Raipur (CSVTU), building strong foundations in programming, data structures, databases, and backend development through coursework and hands-on projects.
 
-<div align="center">
+- **Core:** C, C++, Python, Data Structures & Algorithms
+- **Web:** HTML, CSS, JavaScript, PHP, React and Vite
+- **Backend & data:** MySQL, FastAPI, Spring Boot, Supabase
+- **Currently practising:** Algorithmic problem solving in C++ on LeetCode and GeeksforGeeks
 
-| Category | Technologies & Tools |
-|---|---|
-| Programming Languages | C · C++ · Python · JavaScript · PHP · Java (Basic) · SQL (Basic) |
-| Frontend & Web | HTML5 · CSS3 · Vanilla JavaScript · React (Basic) · Vite (Basic) |
-| Backend & Databases | MySQL 8.0 (Working) · Supabase (Working) · PostgreSQL (Basic) · FastAPI (Basic) · Spring Boot (Basic) · Pydantic (Basic) · Spring Security (Basic) |
-| Developer Tools | Git (Working) · GitHub · VS Code · PowerShell (Working) |
+## Featured projects
 
-</div>
+| Project | What it is | Highlights |
+|---|---|---|
+| **[PrepPath AI](https://github.com/aryanshsharma2025-max/PrepPath-AI)** | Scholarship and opportunity eligibility platform | Gemini-based document extraction with a deterministic Python rule engine; 39 Pytest tests |
+| **[Smart Attendance](https://github.com/aryanshsharma2025-max/Smart-Attendance)** | Attendance management system | Java 17, Spring Boot 3, MySQL, JWT authentication, and role-based access for HOD, faculty, and students |
+| **[ProofChain](https://github.com/aryanshsharma2025-max/ProofChain)** | Document integrity and credential verification prototype | In-browser SHA-256 hashing, Supabase registry lookup, OCR consistency checks, and a Solidity contract with 8 Hardhat tests · [Live demo](https://proof-chain-kappa.vercel.app) |
+| **[Success Academic Analytics Platform](https://github.com/aryanshsharma2025-max/Success_Academic_Analytics_Platform)** | Academic analytics system design | IEEE SRS, 9-role authorization matrix, 13-entity 3NF data model, and a verified 6,991-record synthetic dataset |
+| **[NashaPrahari](https://github.com/aryanshsharma2025-max/nashaprahari)** | Smart India Hackathon 2026 prototype | Mobile-first React 19 and TypeScript interface for field screening workflows and evidence tracking |
+| **[Portfolio](https://github.com/aryanshsharma2025-max/Portfolio)** | Personal developer portfolio | Semantic HTML5, responsive CSS with dark/light themes, and vanilla JavaScript |
 
----
+## Problem solving
 
-### 🚀 Featured Engineering Projects
+- **[DSA_Questions](https://github.com/aryanshsharma2025-max/DSA_Questions)** — 34 solved problems in C++ across LeetCode and GeeksforGeeks, covering arrays, binary search, linked lists, stacks, recursion, backtracking, graphs, and introductory dynamic programming.
+- **[cpp-practice](https://github.com/aryanshsharma2025-max/cpp-practice)** — 246 C++ coursework and practice programs across 12 modules, including pointers, memory management, OOP, STL, and elementary data structures.
+- **[C Programming](https://github.com/aryanshsharma2025-max/C-programs--college-)** · **[Python Programs](https://github.com/aryanshsharma2025-max/Python-Programs)** · **[Web Development Lab](https://github.com/aryanshsharma2025-max/Web-Dev)** — structured coursework collections in C, Python, and web fundamentals.
 
-<div align="center">
-  <img src="./projects.svg" alt="Featured Projects" width="100%">
-</div>
+## Tech stack
 
-<br/>
+**Languages:** C · C++ · Python · JavaScript · TypeScript · PHP · Java · SQL
 
-| Project | Focus | Architecture & Engineering Highlights | Links |
-|:---|:---|:---|:---:|
-| **[PrepPath AI](https://github.com/aryanshsharma2025-max/PrepPath-AI)** | **Backend & Rule Engine** | Uses Gemini for document requirement extraction while evaluating eligibility deterministically in Python to reduce reliance on LLM decisions (while recognizing extraction errors remain possible). Backed by **39 passing Pytest tests** covering criteria matching, income parsing, and input boundaries. | [![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanshsharma2025-max/PrepPath-AI) |
-| **[Smart Attendance](https://github.com/aryanshsharma2025-max/Smart-Attendance)** | **Academic Backend System** | Implemented academic attendance backend using Java 17, Spring Boot 3, and MySQL 8.0 with stateless JWT authentication. Implements role-based access control (HOD/Faculty/Student) and session record ownership protection, and includes **3 JUnit 5 test classes** covering authorization boundaries. | [![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanshsharma2025-max/Smart-Attendance) |
-| **[ProofChain](https://github.com/aryanshsharma2025-max/ProofChain)** | **Document Integrity & Web3** | Document-integrity and credential-consistency verification prototype combining in-browser SHA-256 Web Crypto hashing, Supabase registry lookup, OCR consistency checks, and a Solidity contract with **8 passing local Hardhat tests**. Document hashing verifies byte integrity but does not independently authenticate issuing institution identity. | [![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-black?style=flat-square&logo=vercel)](https://proof-chain-kappa.vercel.app) <br/> [![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanshsharma2025-max/ProofChain) |
-| **[SAAP](https://github.com/aryanshsharma2025-max/Success_Academic_Analytics_Platform)** | **Systems Design & Data Modeling** | Systems design, requirements engineering, and relational data modeling project for an academic analytics platform. Features an IEEE SRS v1.0, 9-role authorization matrix, 13-entity 3NF ERD, and a **6,991-record synthetic dataset** verified with Python integrity tests (frontend and backend implementation planned). | [![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanshsharma2025-max/Success_Academic_Analytics_Platform) |
-| **[NashaPrahari](https://github.com/aryanshsharma2025-max/nashaprahari)** | **Frontend UI Prototype (SIH 2026)** | Frontend user interface prototype for field narcotics testing operations developed for Smart India Hackathon (SIH 2026). Explores mobile-first screening forms, evidence locker tracking, and simulated offline queue behavior in React 19 and TypeScript (currently a UI prototype without a backend, database, or automated test suite). | [![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanshsharma2025-max/nashaprahari) |
-| **[Portfolio Website](https://github.com/aryanshsharma2025-max/Portfolio)** | **Vanilla Web Engineering** | Personal developer portfolio built with semantic HTML5, modern CSS3 variables (dark/light theme persistence in `localStorage`), and vanilla JavaScript with zero framework dependencies or external build overhead. | [![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanshsharma2025-max/Portfolio) |
+**Frontend:** HTML5 · CSS3 · React · Vite
 
----
+**Backend & databases:** FastAPI · Spring Boot · MySQL · PostgreSQL · Supabase
 
-### 💻 Problem Solving & Algorithmic Practice
+**Tools:** Git · GitHub · VS Code · PowerShell
 
-- **[DSA_Questions](https://github.com/aryanshsharma2025-max/DSA_Questions)** — **34 solved algorithmic problems** in modern C++ across LeetCode (31) and GeeksforGeeks (3). Topics explored through implementations include arrays, binary search, linked lists, stacks, recursion, backtracking (N-Queens, Permutations, Combination Sum), graph traversal (Number of Islands, Number of Provinces, Course Schedule, Bipartite Graph), and introductory dynamic programming.
-- **[cpp-practice](https://github.com/aryanshsharma2025-max/cpp-practice)** — **246 verified C++ coursework and practice programs** organized across 12 active modules covering language fundamentals, pointers, memory addressing, object-oriented programming (constructors, encapsulation, inheritance, polymorphism), and elementary data structures as part of ongoing C++ development.
-- **[C Programming (1st Sem)](https://github.com/aryanshsharma2025-max/C-programs--college-)** — **116 verified coursework programs** exploring structured programming, pointers, dynamic memory allocation (`malloc`, `calloc`, `free`), structs, and file streams.
-- **[Python Coursework (2nd Sem)](https://github.com/aryanshsharma2025-max/Python-Programs)** — **87 coursework scripts** covering core Python syntax, recursion, exception handling, and introductory numerical computing with NumPy.
-- **[Web Development Lab](https://github.com/aryanshsharma2025-max/Web-Dev)** — **191 practical lab exercises** exploring semantic HTML5, form validation, CSS layouts, and DOM event handling.
+## Connect
 
-> **Note on Practice Metrics:** All program and solution counts reflect Git-tracked source files (`git ls-files`) representing coursework exercises and active problem-solving practice rather than claims of comprehensive mastery.
+I'm open to software engineering internships, technical mentorship, and opportunities to learn through building.
 
----
-
-### 📫 Contact & Connect
+[LinkedIn](https://www.linkedin.com/in/aryansh-sharma-b17a05396) · [Email](mailto:aryanshsharma2005@gmail.com) · [GitHub](https://github.com/aryanshsharma2025-max)
 
 <div align="center">
-
-  **Open to software engineering internships, technical mentorship, and systems/backend development.**
-
-  <br/>
-
-  <a href="https://www.linkedin.com/in/aryansh-sharma-b17a05396">
-    <img src="https://img.shields.io/badge/LinkedIn-Aryansh_Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:aryanshsharma2005@gmail.com">
-    <img src="https://img.shields.io/badge/Email-aryanshsharma2005@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/aryanshsharma2025-max">
-    <img src="https://img.shields.io/badge/GitHub-aryanshsharma2025--max-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-
-  <br/><br/>
-  <sub>© 2026 Aryansh Sharma • B.Tech Computer Science & Engineering Undergraduate</sub>
+<sub>Aryansh Sharma · B.Tech Computer Science & Engineering · Raipur, India</sub>
 </div>
